@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pensiona_navy">#0F2A4A</color>
+    <color name="pensiona_navy_dark">#091B30</color>
+    <color name="pensiona_green">#22C55E</color>
+    <color name="pensiona_white">#FFFFFF</color>
+    <color name="pensiona_bg">#F4F8FB</color>
+</resources>

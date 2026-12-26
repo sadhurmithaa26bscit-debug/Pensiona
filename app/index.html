@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" data-text-size="normal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Pensiona — Beginner-friendly pension guide, 6 pension categories, eligibility, documents, application steps, glossary, FAQ, quiz, calculator, and quick reference.">
+  <meta name="theme-color" content="#0F2A4A">
+  <title>Pensiona — Pension Guide &amp; Education</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Welcome / Onboarding Overlay -->
+  <section id="welcome-screen" class="welcome-screen hidden" aria-label="Welcome to Pensiona">
+    <div class="welcome-inner">
+      <div class="welcome-top">
+        <div class="welcome-brand">
+          <span id="welcome-logo"></span>
+          <span class="welcome-brand-text">Pensiona</span>
+        </div>
+        <span class="welcome-pill">Educational Guide</span>
+      </div>
+
+      <div class="welcome-illustration-wrap" id="welcome-illustration"></div>
+
+      <div class="welcome-copy">
+        <h1>Understand Your Pension with Confidence</h1>
+        <p>Simple explanations, real-life examples, interactive quizzes, checklists, and a retirement estimator—all offline in one friendly app.</p>
+      </div>
+
+      <div class="welcome-highlights">
+        <div class="welcome-feature">
+          <span class="wf-dot"></span>
+          <span>6 pension categories explained in plain English</span>
+        </div>
+        <div class="welcome-feature">
+          <span class="wf-dot"></span>
+          <span>Eligibility, documents, application steps &amp; glossary</span>
+        </div>
+        <div class="welcome-feature">
+          <span class="wf-dot"></span>
+          <span>Interactive quiz, bookmarks, progress &amp; calculator</span>
+        </div>
+      </div>
+
+      <button type="button" class="btn-welcome" data-action="get-started">
+        <span>Get Started</span>
+        <span id="welcome-arrow"></span>
+      </button>
+      <p class="welcome-note">100% educational &amp; offline • Saved only on your device</p>
+    </div>
+  </section>
+
+  <!-- Main App Shell -->
+  <div class="app-root" id="app-root">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-brand" data-action="nav" data-view="home" role="button" tabindex="0" aria-label="Go to Pensiona Home">
+        <span id="sidebar-logo"></span>
+        <div>
+          <div class="sidebar-brand-name">Pensiona</div>
+          <div class="sidebar-brand-sub">Pension Guide App</div>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="side-nav" aria-label="Sidebar links"></nav>
+
+      <div class="sidebar-card" id="sidebar-progress"></div>
+
+      <div class="sidebar-footer">
+        <button type="button" class="btn-sidebar-ghost" data-action="toggle-phone-preview" id="phone-preview-btn" aria-label="Toggle mobile preview mode">
+          <span id="phone-preview-icon"></span>
+          <span id="phone-preview-label">Phone Preview</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn hidden" id="back-btn" data-action="go-back" aria-label="Go back">
+            <span id="back-icon"></span>
+          </button>
+          <div class="topbar-brand-mobile" id="topbar-logo-wrap" data-action="nav" data-view="home" role="button" tabindex="0" aria-label="Pensiona Home"></div>
+          <div class="topbar-titles">
+            <div class="topbar-kicker" id="topbar-kicker">Pensiona Guide</div>
+            <h1 class="topbar-title" id="topbar-title">Home</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" data-action="open-search" aria-label="Search guides and terms" title="Search">
+            <span id="topbar-search-icon"></span>
+          </button>
+          <button type="button" class="icon-btn icon-btn-badge" data-action="nav" data-view="saved" aria-label="Open saved guides" title="Saved Guides">
+            <span id="topbar-bookmark-icon"></span>
+            <span class="mini-badge hidden" id="topbar-saved-badge">0</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Reminder Banner -->
+      <div class="reminder-banner hidden" id="reminder-banner" role="status"></div>
+
+      <!-- View Mount -->
+      <main id="main-content" class="main-content" tabindex="-1"></main>
+    </div>
+
+    <!-- Bottom Navigation Bar (Mobile) -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Bottom navigation"></nav>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop hidden" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-sheet search-sheet">
+      <div class="sheet-header">
+        <h2 id="search-modal-title">Search Pensiona</h2>
+        <button type="button" class="icon-btn" data-action="close-search" aria-label="Close search">
+          <span id="close-search-icon"></span>
+        </button>
+      </div>
+      <div class="search-input-wrap">
+        <span class="search-prefix-icon" id="modal-search-icon"></span>
+        <input type="search" id="global-search-input" placeholder="Search topics, categories, glossary, FAQs..." autocomplete="off" aria-label="Search Pensiona">
+      </div>
+      <div class="filter-chips" id="search-filter-chips"></div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Confirm Modal -->
+  <div class="modal-backdrop hidden" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-sheet confirm-sheet">
+      <div class="sheet-header">
+        <h2 id="confirm-title">Confirm Action</h2>
+        <button type="button" class="icon-btn" data-action="cancel-confirm" aria-label="Cancel">
+          <span id="close-confirm-icon"></span>
+        </button>
+      </div>
+      <p id="confirm-message" class="confirm-message"></p>
+      <div class="confirm-actions">
+        <button type="button" class="btn-outline" data-action="cancel-confirm">Cancel</button>
+        <button type="button" class="btn-danger" id="confirm-ok-btn" data-action="accept-confirm">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts (ordered so file:// and Android WebView work seamlessly offline) -->
+  <script src="js/icons.js"></script>
+  <script src="data/pensionData.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

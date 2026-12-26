@@ -1,0 +1,14 @@
+# Large binary (>100 MB GitHub file size limit; kept locally on disk)
+Pensiona-Download/openjdk-17-windows-x64.zip
+
+# Legacy template backup (separate nested git repo)
+/pensiona/
+
+# Temporary / OS / build artifacts
+*.log
+*.idsig
+*.jks
+*.keystore
+node_modules/
+.DS_Store
+Thumbs.db

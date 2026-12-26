@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="PensionaTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/pensiona_navy</item>
+        <item name="android:colorPrimaryDark">@color/pensiona_navy_dark</item>
+        <item name="android:colorAccent">@color/pensiona_green</item>
+        <item name="android:statusBarColor">@color/pensiona_navy</item>
+        <item name="android:navigationBarColor">@color/pensiona_white</item>
+        <item name="android:windowBackground">@color/pensiona_bg</item>
+    </style>
+</resources>
