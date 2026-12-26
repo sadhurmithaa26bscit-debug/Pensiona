@@ -106,6 +106,37 @@ adb install -r Pensiona-Download\Pensiona-1.0.1.apk
 
 ---
 
+## 🔀 Application Flow Chart
+
+```mermaid
+flowchart TD
+    A["Launch Pensiona App"] --> B{"First Time User?"}
+    B -- Yes --> C["Welcome Screen (Logo, Illustration, Get Started)"]
+    C --> D["Home Dashboard"]
+    B -- No --> D
+
+    D --> E["Global Search"]
+    D --> F["Guide Hub"]
+    D --> G["6 Pension Categories"]
+    D --> H["Quiz (5-Q / 15-Q)"]
+    D --> I["Quick Reference"]
+    D --> J["Settings & Reminders"]
+
+    G --> G1["18 Topics + Real-Life Examples"]
+    G1 --> K["Bookmark & Mark Completed"]
+
+    F --> F1["Eligibility • Documents • 8 Steps • Glossary • FAQ • Calculator"]
+    H --> H1["Results Page + Score & Explanations"]
+
+    K --> L[("Offline localStorage")]
+    F1 --> L
+    H1 --> L
+    J --> L
+    L --> M["Saved Guides & Learning Progress"]
+```
+
+---
+
 ## 🗂️ Project Structure
 
 ```text

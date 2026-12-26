@@ -16,6 +16,42 @@ A complete, beginner-friendly, offline-first mobile application named **Pensiona
 - **Interactive Quiz & Results:** Quick 5-question and Full 15-question MCQs with score circle, correct/incorrect counts, and explanations
 - **Search, Bookmarks & Saved Guides, Learning Progress & Badges, Optional Learning Reminders, Text Size Accessibility, Offline `localStorage`**
 
+## 🔀 Application Flowchart
+
+```mermaid
+flowchart TD
+    A["Launch Pensiona App"] --> B{"First Time User?"}
+    B -- Yes --> C["Welcome Screen (Logo, Illustration, Get Started)"]
+    C --> D["Home Dashboard"]
+    B -- No --> D
+
+    D --> E["Global Search"]
+    D --> F["Pension Guide Hub"]
+    D --> G["6 Pension Categories"]
+    D --> H["Interactive Quiz"]
+    D --> I["Quick Reference Sheet"]
+    D --> J["Settings & Reminders"]
+
+    G --> G1["Government / Private / Planning / Family / Disability / NPS"]
+    G1 --> G2["18 Beginner Topics + Real-Life Examples"]
+    G2 --> K["Bookmark & Mark Completed"]
+
+    F --> F1["Eligibility (Scheme Rules Vary)"]
+    F --> F2["Documents Checklist"]
+    F --> F3["8-Step Application Guide"]
+    F --> F4["Glossary (22 Terms) & FAQs (14)"]
+    F --> F5["Pension Calculator (Illustrative SVG Chart)"]
+
+    H --> H1["Quick 5-Q or Full 15-Q Quiz"]
+    H1 --> H2["Quiz Results + Explanations"]
+
+    K --> L[("Offline localStorage")]
+    H2 --> L
+    F2 --> L
+    J --> L
+    L --> M["Saved Guides & Learning Progress"]
+```
+
 ## 🗂️ Repository Structure
 ```text
 ├── app/                 # Mobile-friendly offline web app (HTML/CSS/JS)
